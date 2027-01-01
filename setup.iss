@@ -16,6 +16,9 @@ ChangesAssociations=yes
 Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
 [Files]
 Source: "FreeCut.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"; Flags: ignoreversion
+[LicenseFile]
+LICENSE
 [Registry]
 ; перед установкой снимаем старый per-user пункт (HKCU), чтобы не было дублей
 Root: HKLM; Subkey: "Software\Classes\SystemFileAssociations\image\shell\Кадрировать"; ValueType: string; ValueName: ""; ValueData: "Кадрировать"; Flags: uninsdeletekey; BeforeInstall: RemoveUserMenu
